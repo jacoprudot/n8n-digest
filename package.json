@@ -1,0 +1,37 @@
+{
+  "name": "n8n-digest",
+  "version": "0.1.0",
+  "description": "Weekly triage tool for the n8n community jobs feed. AI-operator demo.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests --ext .ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.29.0",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@vitest/coverage-v8": "^2.1.0",
+    "eslint": "^9.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "author": "Jacobo Prudot <jaco@leongael.xyz>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jacoprudot/n8n-digest.git"
+  }
+}
